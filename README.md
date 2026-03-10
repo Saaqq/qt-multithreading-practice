@@ -51,8 +51,13 @@ ctest --test-dir build-tests --output-on-failure
 
 ## Demo Video
 
-- 视频文件位置：`docs/assets/disvideo.mp4`
-- GitHub 查看：[`docs/assets/disvideo.mp4`](docs/assets/disvideo.mp4)
+- 视频文件：[`docs/assets/disvideo.mp4`](docs/assets/disvideo.mp4)
+- 封面图：`docs/assets/disvideo.png`
+- GIF 预览：`docs/assets/disvideo.gif`
+
+<video src="docs/assets/disvideo.mp4" poster="docs/assets/disvideo.png" controls preload="metadata" width="960"></video>
+
+![Demo GIF](docs/assets/disvideo.gif)
 
 ## License
 
