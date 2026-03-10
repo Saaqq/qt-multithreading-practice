@@ -49,6 +49,11 @@ ctest --test-dir build-tests --output-on-failure
 - 矩阵场景详细设计：`docs/design/scenes/matrix.md`
 - 生产者-消费者场景详细设计：`docs/design/scenes/producer-consumer.md`
 
+## Demo Video
+
+- 视频文件位置：`docs/assets/disvideo.mp4`
+- GitHub 查看：[`docs/assets/disvideo.mp4`](docs/assets/disvideo.mp4)
+
 ## License
 
 This project is licensed under the MIT License. See `LICENSE` for details.
