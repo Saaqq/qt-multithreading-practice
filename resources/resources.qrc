@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/upArrow.svg</file>
+        <file>images/downArrow.svg</file>
+        <file>images/upArrow.png</file>
+    </qresource>
+</RCC>
